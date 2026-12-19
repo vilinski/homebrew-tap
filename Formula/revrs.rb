@@ -1,25 +1,25 @@
 class Revrs < Formula
   desc "Multi-agent code review supervisor"
   homepage "https://github.com/vilinski/revrs#readme"
-  version "0.1.1"
+  version "0.2.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/vilinski/revrs/releases/download/v0.1.1/revrs-aarch64-apple-darwin.tar.xz"
-      sha256 "8157877f0660dc2d2ec255d056c16cbac0425eb1ff76f2f2c36752e02e964872"
+      url "https://github.com/vilinski/revrs/releases/download/v0.2.1/revrs-aarch64-apple-darwin.tar.xz"
+      sha256 "98fa26899f997a6fbbf284075d102fd504b7d3e3c8aa06e03aab1c60258e28f3"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/vilinski/revrs/releases/download/v0.1.1/revrs-x86_64-apple-darwin.tar.xz"
-      sha256 "5bd8966686b501f2847850ca0f02fab76fe9e6191eab4ef531668271c926486d"
+      url "https://github.com/vilinski/revrs/releases/download/v0.2.1/revrs-x86_64-apple-darwin.tar.xz"
+      sha256 "354d9743ce643df75036247bf0c7c42ebf73527b89970d525b03e73540bf3a1e"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/vilinski/revrs/releases/download/v0.1.1/revrs-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "22ef63aa861cff9e5e7bf13bae0d825c6f23d5e1e0cf485815e79b910a46e370"
+      url "https://github.com/vilinski/revrs/releases/download/v0.2.1/revrs-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "b0ddca1a4badfde7c2e46b71cf3c725335728093929337e45a6603402d3d4274"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/vilinski/revrs/releases/download/v0.1.1/revrs-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "b02bcc139ec5cb3877a6862c78bbbc44db50d98cd10430e9d9d453845601b8b2"
+      url "https://github.com/vilinski/revrs/releases/download/v0.2.1/revrs-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "36926d472c5e367403dc6048a5df88d3814b0bd59eb82db0c853fd7f14a8be2b"
     end
   end
   license "MIT"
